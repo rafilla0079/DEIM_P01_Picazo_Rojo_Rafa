@@ -5,6 +5,10 @@ TagManager:
   serializedVersion: 3
   tags:
   - Arbol
+  - 01
+  - Enemy
+  - EliminarMap
+  - Respawn2
   layers:
   - Default
   - TransparentFX
