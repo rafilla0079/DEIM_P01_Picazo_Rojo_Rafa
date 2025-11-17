@@ -4,6 +4,11 @@ public class PlayerMovement : MonoBehaviour
 {
     public float speed = 3f;   // Velocidad de movimiento
     private Rigidbody2D rb;
+    public float rayDistance = 0.3f; //Distancia del Raycast
+    public LayerMask wallLayer; //capa donde estan las paredes / bordes
+
+    private float moveInput;
+
     void Update()
     {
         float moveInput = 0f;

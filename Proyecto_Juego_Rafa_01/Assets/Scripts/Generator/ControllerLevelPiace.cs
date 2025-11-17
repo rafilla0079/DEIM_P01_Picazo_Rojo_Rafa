@@ -4,7 +4,7 @@ public class ControllerLevelPiace : MonoBehaviour
 {
     public float speed = 5f;
 
-    public GeneratorLevel level;
+    public float size;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -30,7 +30,7 @@ public class ControllerLevelPiace : MonoBehaviour
         }
         else if (collision.CompareTag("Respawn2"))
         {
-            GeneratorLevel.AddNewPiece();
+            GeneratorLevel.AddNewPiece(transform.position - new Vector3 (0, size, 0));
             
         }
 

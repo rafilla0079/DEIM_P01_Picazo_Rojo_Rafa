@@ -9,6 +9,7 @@ TagManager:
   - Enemy
   - EliminarMap
   - Respawn2
+  - Peligro
   layers:
   - Default
   - TransparentFX

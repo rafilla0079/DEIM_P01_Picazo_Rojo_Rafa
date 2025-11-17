@@ -24,10 +24,10 @@ public class GeneratorLevel : MonoBehaviour
 
 
 
-    public static void AddNewPiece()
+    public static void AddNewPiece(Vector3 spamPosition)
     {
         //Objeto aleatorio de la lista
-        Instantiate(instance.piece[Random.Range(0, instance.piece.Count)], new Vector3(0, -20, 0), Quaternion.identity);
+        Instantiate(instance.piece[Random.Range(0, instance.piece.Count)], spamPosition,  Quaternion.identity);
     }
 
     
