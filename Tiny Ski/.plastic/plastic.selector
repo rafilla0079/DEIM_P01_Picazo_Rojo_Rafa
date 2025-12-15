@@ -1,0 +1,4 @@
+repository "01_Rafa/Tiny Ski@6872668656854@cloud"
+  path "/"
+    br "/main"
+    co "/main"

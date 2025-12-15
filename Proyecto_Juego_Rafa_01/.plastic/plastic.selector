@@ -1,4 +1,0 @@
-repository "01_Rafa/Proyecto_Juego_Rafa_01@6872668656854@cloud"
-  path "/"
-    br "/main"
-    co "/main"
